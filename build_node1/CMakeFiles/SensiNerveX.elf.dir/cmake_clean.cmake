@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/SensiNerveX.elf.dir/drivers/i2c/i2c_driver.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/drivers/i2c/i2c_driver.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/drivers/mpu6050/mpu6050_driver.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/drivers/mpu6050/mpu6050_driver.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/drivers/spi/spi_driver.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/drivers/spi/spi_driver.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/drivers/uart/uart_driver.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/drivers/uart/uart_driver.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/fed/federation.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/fed/federation.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/fs/fatfs/ff.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/fs/fatfs/ff.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/fs/fatfs/ffsystem.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/fs/fatfs/ffsystem.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/fs/fatfs/ffunicode.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/fs/fatfs/ffunicode.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/fs/sd_storage.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/fs/sd_storage.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/ml/mlp.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/ml/mlp.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/src/features.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/src/features.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/src/main.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/src/main.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/src/supervisor.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/src/supervisor.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/src/syscalls.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/src/syscalls.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/src/system_init.c.obj"
+  "CMakeFiles/SensiNerveX.elf.dir/src/system_init.c.obj.d"
+  "CMakeFiles/SensiNerveX.elf.dir/startup/startup_stm32f405.s.obj"
+  "SensiNerveX.elf"
+  "SensiNerveX.elf.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang ASM C)
+  include(CMakeFiles/SensiNerveX.elf.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

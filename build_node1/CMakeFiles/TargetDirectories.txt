@@ -1,0 +1,5 @@
+/home/sumit/Documents/SensiNerveX/SensiNerveX_V2_bare/build_node1/CMakeFiles/SensiNerveX.elf.dir
+/home/sumit/Documents/SensiNerveX/SensiNerveX_V2_bare/build_node1/CMakeFiles/flash.dir
+/home/sumit/Documents/SensiNerveX/SensiNerveX_V2_bare/build_node1/CMakeFiles/erase.dir
+/home/sumit/Documents/SensiNerveX/SensiNerveX_V2_bare/build_node1/CMakeFiles/edit_cache.dir
+/home/sumit/Documents/SensiNerveX/SensiNerveX_V2_bare/build_node1/CMakeFiles/rebuild_cache.dir
